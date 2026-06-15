@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Obrigado! — AZX Performance</title>
+<link rel="icon" type="image/png" href="assets/P2%20-%20Branco.png" />
+<link rel="apple-touch-icon" href="assets/P2%20-%20Branco.png" />
+<meta name="robots" content="noindex" />
+<meta name="description" content="Recebemos o seu cadastro. Assista ao vídeo e veja os próximos passos com a AZX Performance." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div id="top-band" aria-hidden="true"><div class="glow"></div><div class="grid"></div></div>
+<div id="aura" aria-hidden="true"></div>
+<div id="grid-bg" aria-hidden="true"></div>
+<div id="vignette" aria-hidden="true"></div>
+
+<svg style="display:none" aria-hidden="true">
+  <filter id="grain-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="4" stitchTiles="stitch" result="noise"/>
+    <feColorMatrix type="saturate" values="0" in="noise"/>
+  </filter>
+</svg>
+<div id="grain" aria-hidden="true" style="display:none"></div>
+<div class="blob-wrap" id="blobWrap" aria-hidden="true" style="display:none">
+  <div class="blob blob-1"></div><div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+</div>
+
+<div class="wrap" style="justify-content:flex-start;padding-top:44px">
+  <div class="thanks">
+
+    <img src="assets/AZX.png" alt="AZX Performance" class="logo-img fade-up d1" />
+
+    <div class="check fade-up d2">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#1c1810" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"></polyline>
+      </svg>
+    </div>
+
+    <h1 class="fade-up d2"><span class="gold">Obrigado!</span> Recebemos o seu cadastro</h1>
+    <p class="lead fade-up d3">Assista ao vídeo abaixo para entender <strong>os próximos passos</strong> e como vamos transformar a estrutura comercial da sua clínica.</p>
+
+    <!-- ============================================================
+         VÍDEO: troque o bloco .video-ph abaixo por um iframe, ex.:
+         <iframe src="https://www.youtube.com/embed/SEU_ID" title="AZX"
+           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+           allowfullscreen></iframe>
+         ============================================================ -->
+    <div class="video-box fade-up d3">
+      <div class="video-ph">
+        <span class="play">
+          <svg viewBox="0 0 24 24" fill="#1c1810"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+        <span>Vídeo em breve</span>
+      </div>
+    </div>
+
+    <div class="steps fade-up d4">
+      <div class="step">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <p>Entraremos em contato em <b>até 24h úteis</b> pelo WhatsApp e por ligação. Horário de atendimento: <b>seg a sex, 9h às 18h</b>.</p>
+      </div>
+      <div class="step">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <p>Confira se o <b>seu celular foi digitado corretamente</b>, é por ele que faremos contato.</p>
+      </div>
+      <div class="step">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></span>
+        <p>Enquanto aguarda, <b>siga a AZX no Instagram</b> e veja mais cases de clínicas que escalaram com a gente.</p>
+      </div>
+    </div>
+
+    <a class="cta fade-up d5" href="https://www.instagram.com/azxperformance/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+      Seguir @azxperformance
+    </a>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <img src="assets/P2%20-%20Branco.png" alt="P2" class="footer-logo-img" />
+    <div class="footer-links">
+      <button class="footer-legal-btn" onclick="openModal('privacy')">Política de Privacidade</button>
+      <button class="footer-legal-btn" onclick="openModal('terms')">Termos de Uso</button>
+    </div>
+    <div class="footer-copy">© <span id="year"></span> AZX Performance · Todos os direitos reservados</div>
+  </div>
+</footer>
+
+<!-- MODAL: PRIVACIDADE -->
+<div class="modal-backdrop" id="modal-privacy" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('privacy')" aria-label="Fechar">
+      <svg viewBox="0 0 14 14" fill="none" width="14" height="14"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <p class="modal-title">Política de Privacidade</p>
+    <div class="modal-body">
+      <p>A <strong>AZX Performance</strong> respeita a sua privacidade e trata os dados pessoais em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).</p>
+      <p>Os dados informados no formulário (nome, celular, Instagram e respostas) são coletados <strong>exclusivamente</strong> para que nossa equipe entre em contato e realize o diagnóstico da sua estrutura comercial.</p>
+      <p>Seus dados <strong>não são vendidos nem compartilhados</strong> com terceiros para fins comerciais. Você pode solicitar a correção ou exclusão dos seus dados a qualquer momento entrando em contato com nossa equipe.</p>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL: TERMOS -->
+<div class="modal-backdrop" id="modal-terms" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('terms')" aria-label="Fechar">
+      <svg viewBox="0 0 14 14" fill="none" width="14" height="14"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <p class="modal-title">Termos de Uso</p>
+    <div class="modal-body">
+      <p>Ao preencher e enviar o formulário, você solicita o contato da equipe da <strong>AZX Performance</strong> para um diagnóstico comercial gratuito, sem qualquer obrigação de contratação.</p>
+      <p>O envio do formulário não gera vínculo contratual. O início de qualquer trabalho está condicionado à apresentação e aceite de proposta formal entre as partes.</p>
+      <p>As informações fornecidas devem ser verídicas. A AZX Performance não se responsabiliza por dados incorretos que impeçam o contato.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  function openModal(id){ const m = document.getElementById("modal-"+id); if(!m) return; m.classList.add("open"); document.body.style.overflow="hidden"; }
+  function closeModal(id){ const m = document.getElementById("modal-"+id); if(!m) return; m.classList.remove("open"); document.body.style.overflow=""; }
+  document.querySelectorAll(".modal-backdrop").forEach(m => m.addEventListener("click", e => { if(e.target===m) closeModal(m.id.replace("modal-","")); }));
+  document.addEventListener("keydown", e => { if(e.key==="Escape") document.querySelectorAll(".modal-backdrop.open").forEach(m => closeModal(m.id.replace("modal-",""))); });
+  // Liga grão + blobs (igual à home)
+  window.addEventListener("load", function (){
+    setTimeout(function (){
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const g = document.getElementById('grain'); const b = document.getElementById('blobWrap');
+      if (g) g.style.display = '';
+      if (b){ b.style.cssText += 'opacity:0;transition:opacity 1.4s ease'; b.style.display=''; requestAnimationFrame(()=>requestAnimationFrame(()=>{b.style.opacity='1';})); }
+    }, 300);
+  });
+</script>
+</body>
+</html>
