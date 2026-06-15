@@ -256,6 +256,9 @@ footer{position:relative;z-index:2;flex-shrink:0;border-top:1px solid var(--glas
 .thanks .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:100px;background:#fff;color:#1a1206;font-size:15px;font-weight:700;text-decoration:none;transition:transform .15s,box-shadow .25s,background .25s;box-shadow:0 6px 20px rgba(0,0,0,0.35)}
 .thanks .cta:hover{transform:translateY(-2px);background:#fff5da;box-shadow:0 0 0 2px rgba(227,195,120,0.55),0 5px 16px rgba(0,0,0,0.40),inset 0 0 20px rgba(255,205,110,0.45)}
 .thanks .cta svg{width:18px;height:18px}
+/* Variante WhatsApp (verde) */
+.thanks .cta--wa{background:#25d366;color:#fff;box-shadow:0 6px 20px rgba(37,211,102,0.35)}
+.thanks .cta--wa:hover{background:#1fbe5a;box-shadow:0 0 0 2px rgba(37,211,102,0.45),0 8px 26px rgba(37,211,102,0.5),inset 0 0 0 rgba(0,0,0,0)}
 
 /* fade-up */
 @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
